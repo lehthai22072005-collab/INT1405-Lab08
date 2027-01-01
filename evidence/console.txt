@@ -1,0 +1,39 @@
+[S1] START: Socket server sẵn sàng
+[S2] START: Socket server sẵn sàng
+[S3] START: Socket server sẵn sàng
+[S4] START: Socket server sẵn sàng
+[S5] START: Socket server sẵn sàng
+[S1] MERGE: user1 v1 Bob
+[S2] MERGE: user1 v1 Bob
+[S3] MERGE: user1 v1 Bob
+[S1] START: Socket server sẵn sàng
+[S2] START: Socket server sẵn sàng
+[S3] START: Socket server sẵn sàng
+[S4] START: Socket server sẵn sàng
+[S5] START: Socket server sẵn sàng
+[S1] MERGE: user1 v1 Bob
+[S2] MERGE: user1 v1 Bob
+[S3] MERGE: user1 v1 Bob
+[S1] MERGE: user1 v2 TOMBSTONE
+[S2] MERGE: user1 v2 TOMBSTONE
+[S3] MERGE: user1 v2 TOMBSTONE
+[S4] MERGE: user1 v2 TOMBSTONE
+[S1] GOSSIP: Push-pull anti-entropy với S4
+[S5] MERGE: user1 v2 TOMBSTONE
+[S4] GOSSIP: Push-pull anti-entropy với S5
+[S1] START: Socket server sẵn sàng
+[S2] START: Socket server sẵn sàng
+[S3] START: Socket server sẵn sàng
+[S4] START: Socket server sẵn sàng
+[S5] START: Socket server sẵn sàng
+[S1] MERGE: user1 v1 Bob
+[S2] MERGE: user1 v1 Bob
+[S3] MERGE: user1 v1 Bob
+[S1] START: Socket server sẵn sàng
+[S2] START: Socket server sẵn sàng
+[S3] START: Socket server sẵn sàng
+[S4] START: Socket server sẵn sàng
+[S5] START: Socket server sẵn sàng
+[S1] MERGE: auto v1 Convergence
+[S2] MERGE: auto v1 Convergence
+[S3] MERGE: auto v1 Convergence

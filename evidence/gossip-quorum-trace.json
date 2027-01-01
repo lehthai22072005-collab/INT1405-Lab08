@@ -1,0 +1,822 @@
+{
+  "write": {
+    "ok": true,
+    "result": {
+      "message": "Chỉ S1,S2,S3 có Bob v1. Gossip đang tạm dừng để quan sát.",
+      "read": {
+        "deleted": false,
+        "key": "user1",
+        "record": {
+          "is_tombstone": false,
+          "value": "Bob",
+          "version_number": 1
+        },
+        "responses": {
+          "S1": {
+            "is_tombstone": false,
+            "value": "Bob",
+            "version_number": 1
+          },
+          "S2": {
+            "is_tombstone": false,
+            "value": "Bob",
+            "version_number": 1
+          },
+          "S3": {
+            "is_tombstone": false,
+            "value": "Bob",
+            "version_number": 1
+          }
+        },
+        "value": "Bob"
+      },
+      "write": {
+        "acks": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "committed": true,
+        "key": "user1",
+        "record": {
+          "is_tombstone": false,
+          "value": "Bob",
+          "version_number": 1
+        }
+      }
+    },
+    "state": {
+      "events": [
+        {
+          "actor": "S1",
+          "at": 1798654242.6236637,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S2",
+          "at": 1798654242.7469642,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S3",
+          "at": 1798654242.8526254,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S4",
+          "at": 1798654243.009921,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S5",
+          "at": 1798654243.1072686,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S1",
+          "at": 1798654243.1214557,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v1 Bob"
+        },
+        {
+          "actor": "S2",
+          "at": 1798654243.1220498,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v1 Bob"
+        },
+        {
+          "actor": "S3",
+          "at": 1798654243.12262,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v1 Bob"
+        },
+        {
+          "actor": "CONTROL",
+          "at": 1798654243.122815,
+          "detail": {
+            "replicas": [
+              "S1",
+              "S2",
+              "S3"
+            ],
+            "tombstone": false
+          },
+          "kind": "QUORUM_WRITE",
+          "message": "user1 v1: 3/3 ACK"
+        }
+      ],
+      "links": [],
+      "nodes": [
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {
+              "user1": {
+                "is_tombstone": false,
+                "value": "Bob",
+                "version_number": 1
+              }
+            }
+          },
+          "id": "S1",
+          "label": "S1",
+          "online": true
+        },
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {
+              "user1": {
+                "is_tombstone": false,
+                "value": "Bob",
+                "version_number": 1
+              }
+            }
+          },
+          "id": "S2",
+          "label": "S2",
+          "online": true
+        },
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {
+              "user1": {
+                "is_tombstone": false,
+                "value": "Bob",
+                "version_number": 1
+              }
+            }
+          },
+          "id": "S3",
+          "label": "S3",
+          "online": true
+        },
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {}
+          },
+          "id": "S4",
+          "label": "S4",
+          "online": true
+        },
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {}
+          },
+          "id": "S5",
+          "label": "S5",
+          "online": true
+        }
+      ],
+      "result": {
+        "message": "Chỉ S1,S2,S3 có Bob v1. Gossip đang tạm dừng để quan sát.",
+        "read": {
+          "deleted": false,
+          "key": "user1",
+          "record": {
+            "is_tombstone": false,
+            "value": "Bob",
+            "version_number": 1
+          },
+          "responses": {
+            "S1": {
+              "is_tombstone": false,
+              "value": "Bob",
+              "version_number": 1
+            },
+            "S2": {
+              "is_tombstone": false,
+              "value": "Bob",
+              "version_number": 1
+            },
+            "S3": {
+              "is_tombstone": false,
+              "value": "Bob",
+              "version_number": 1
+            }
+          },
+          "value": "Bob"
+        },
+        "write": {
+          "acks": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "committed": true,
+          "key": "user1",
+          "record": {
+            "is_tombstone": false,
+            "value": "Bob",
+            "version_number": 1
+          }
+        }
+      }
+    }
+  },
+  "deletion": {
+    "ok": true,
+    "result": {
+      "deletion": {
+        "acks": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "committed": true,
+        "key": "user1",
+        "record": {
+          "is_tombstone": true,
+          "value": null,
+          "version_number": 2
+        }
+      },
+      "message": "Tombstone v2 thắng Bob v1; S4 và S5 không làm key sống lại.",
+      "read": {
+        "deleted": true,
+        "key": "user1",
+        "record": {
+          "is_tombstone": true,
+          "value": null,
+          "version_number": 2
+        },
+        "responses": {
+          "S1": {
+            "is_tombstone": true,
+            "value": null,
+            "version_number": 2
+          },
+          "S2": {
+            "is_tombstone": true,
+            "value": null,
+            "version_number": 2
+          },
+          "S3": {
+            "is_tombstone": true,
+            "value": null,
+            "version_number": 2
+          }
+        },
+        "value": null
+      }
+    },
+    "state": {
+      "events": [
+        {
+          "actor": "S1",
+          "at": 1798654243.4645796,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S2",
+          "at": 1798654243.5839086,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S3",
+          "at": 1798654243.7141604,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S4",
+          "at": 1798654243.8910263,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S5",
+          "at": 1798654244.0245638,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S1",
+          "at": 1798654244.067957,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v1 Bob"
+        },
+        {
+          "actor": "S2",
+          "at": 1798654244.0691698,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v1 Bob"
+        },
+        {
+          "actor": "S3",
+          "at": 1798654244.070393,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v1 Bob"
+        },
+        {
+          "actor": "CONTROL",
+          "at": 1798654244.0709515,
+          "detail": {
+            "replicas": [
+              "S1",
+              "S2",
+              "S3"
+            ],
+            "tombstone": false
+          },
+          "kind": "QUORUM_WRITE",
+          "message": "user1 v1: 3/3 ACK"
+        },
+        {
+          "actor": "S1",
+          "at": 1798654244.0719182,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v2 TOMBSTONE"
+        },
+        {
+          "actor": "S2",
+          "at": 1798654244.0726728,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v2 TOMBSTONE"
+        },
+        {
+          "actor": "S3",
+          "at": 1798654244.073445,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v2 TOMBSTONE"
+        },
+        {
+          "actor": "CONTROL",
+          "at": 1798654244.0737035,
+          "detail": {
+            "replicas": [
+              "S1",
+              "S2",
+              "S3"
+            ],
+            "tombstone": true
+          },
+          "kind": "QUORUM_WRITE",
+          "message": "user1 v2: 3/3 ACK"
+        },
+        {
+          "actor": "S4",
+          "at": 1798654244.079336,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v2 TOMBSTONE"
+        },
+        {
+          "actor": "S1",
+          "at": 1798654244.0797231,
+          "detail": {},
+          "kind": "GOSSIP",
+          "message": "Push-pull anti-entropy với S4"
+        },
+        {
+          "actor": "S5",
+          "at": 1798654244.0924103,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v2 TOMBSTONE"
+        },
+        {
+          "actor": "S4",
+          "at": 1798654244.0927963,
+          "detail": {},
+          "kind": "GOSSIP",
+          "message": "Push-pull anti-entropy với S5"
+        }
+      ],
+      "links": [],
+      "nodes": [
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {
+              "user1": {
+                "is_tombstone": true,
+                "value": null,
+                "version_number": 2
+              }
+            }
+          },
+          "id": "S1",
+          "label": "S1",
+          "online": true
+        },
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {
+              "user1": {
+                "is_tombstone": true,
+                "value": null,
+                "version_number": 2
+              }
+            }
+          },
+          "id": "S2",
+          "label": "S2",
+          "online": true
+        },
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {
+              "user1": {
+                "is_tombstone": true,
+                "value": null,
+                "version_number": 2
+              }
+            }
+          },
+          "id": "S3",
+          "label": "S3",
+          "online": true
+        },
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {
+              "user1": {
+                "is_tombstone": true,
+                "value": null,
+                "version_number": 2
+              }
+            }
+          },
+          "id": "S4",
+          "label": "S4",
+          "online": true
+        },
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {
+              "user1": {
+                "is_tombstone": true,
+                "value": null,
+                "version_number": 2
+              }
+            }
+          },
+          "id": "S5",
+          "label": "S5",
+          "online": true
+        }
+      ],
+      "result": {
+        "deletion": {
+          "acks": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "committed": true,
+          "key": "user1",
+          "record": {
+            "is_tombstone": true,
+            "value": null,
+            "version_number": 2
+          }
+        },
+        "message": "Tombstone v2 thắng Bob v1; S4 và S5 không làm key sống lại.",
+        "read": {
+          "deleted": true,
+          "key": "user1",
+          "record": {
+            "is_tombstone": true,
+            "value": null,
+            "version_number": 2
+          },
+          "responses": {
+            "S1": {
+              "is_tombstone": true,
+              "value": null,
+              "version_number": 2
+            },
+            "S2": {
+              "is_tombstone": true,
+              "value": null,
+              "version_number": 2
+            },
+            "S3": {
+              "is_tombstone": true,
+              "value": null,
+              "version_number": 2
+            }
+          },
+          "value": null
+        }
+      }
+    }
+  },
+  "quorum_failure": {
+    "ok": true,
+    "result": {
+      "online": 2,
+      "reason": "Thiếu write quorum: 2/3. Không bắt đầu ghi.",
+      "rejected": true,
+      "required": 3
+    },
+    "state": {
+      "events": [
+        {
+          "actor": "S1",
+          "at": 1798654244.9784737,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S2",
+          "at": 1798654245.123602,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "S1",
+          "at": 1798654245.43942,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v1 Bob"
+        },
+        {
+          "actor": "S2",
+          "at": 1798654245.440028,
+          "detail": {},
+          "kind": "MERGE",
+          "message": "user1 v1 Bob"
+        },
+        {
+          "actor": "CONTROL",
+          "at": 1798654245.4407125,
+          "detail": {
+            "replicas": [
+              "S1",
+              "S2",
+              "S3"
+            ],
+            "tombstone": false
+          },
+          "kind": "QUORUM_WRITE",
+          "message": "user1 v1: 3/3 ACK"
+        }
+      ],
+      "links": [],
+      "nodes": [
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {
+              "user1": {
+                "is_tombstone": false,
+                "value": "Bob",
+                "version_number": 1
+              }
+            }
+          },
+          "id": "S1",
+          "label": "S1",
+          "online": true
+        },
+        {
+          "detail": {
+            "gossip_enabled": false,
+            "interval_seconds": 2,
+            "records": {
+              "user1": {
+                "is_tombstone": false,
+                "value": "Bob",
+                "version_number": 1
+              }
+            }
+          },
+          "id": "S2",
+          "label": "S2",
+          "online": true
+        },
+        {
+          "detail": {},
+          "id": "S3",
+          "label": "S3",
+          "online": false
+        },
+        {
+          "detail": {},
+          "id": "S4",
+          "label": "S4",
+          "online": false
+        },
+        {
+          "detail": {},
+          "id": "S5",
+          "label": "S5",
+          "online": false
+        }
+      ],
+      "result": {
+        "online": 2,
+        "reason": "Thiếu write quorum: 2/3. Không bắt đầu ghi.",
+        "rejected": true,
+        "required": 3
+      }
+    }
+  },
+  "automatic_convergence": {
+    "events": [
+      {
+        "actor": "S1",
+        "at": 1798654245.763108,
+        "detail": {},
+        "kind": "START",
+        "message": "Socket server sẵn sàng"
+      },
+      {
+        "actor": "S2",
+        "at": 1798654245.8628557,
+        "detail": {},
+        "kind": "START",
+        "message": "Socket server sẵn sàng"
+      },
+      {
+        "actor": "S3",
+        "at": 1798654245.9574935,
+        "detail": {},
+        "kind": "START",
+        "message": "Socket server sẵn sàng"
+      },
+      {
+        "actor": "S4",
+        "at": 1798654246.0637515,
+        "detail": {},
+        "kind": "START",
+        "message": "Socket server sẵn sàng"
+      },
+      {
+        "actor": "S5",
+        "at": 1798654246.1713073,
+        "detail": {},
+        "kind": "START",
+        "message": "Socket server sẵn sàng"
+      },
+      {
+        "actor": "S1",
+        "at": 1798654246.4159348,
+        "detail": {},
+        "kind": "MERGE",
+        "message": "auto v1 Convergence"
+      },
+      {
+        "actor": "S2",
+        "at": 1798654246.4177616,
+        "detail": {},
+        "kind": "MERGE",
+        "message": "auto v1 Convergence"
+      },
+      {
+        "actor": "S3",
+        "at": 1798654246.4235783,
+        "detail": {},
+        "kind": "MERGE",
+        "message": "auto v1 Convergence"
+      },
+      {
+        "actor": "CONTROL",
+        "at": 1798654246.4249537,
+        "detail": {
+          "replicas": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "tombstone": false
+        },
+        "kind": "QUORUM_WRITE",
+        "message": "auto v1: 3/3 ACK"
+      }
+    ],
+    "links": [],
+    "nodes": [
+      {
+        "detail": {
+          "gossip_enabled": true,
+          "interval_seconds": 2,
+          "records": {
+            "auto": {
+              "is_tombstone": false,
+              "value": "Convergence",
+              "version_number": 1
+            }
+          }
+        },
+        "id": "S1",
+        "label": "S1",
+        "online": true
+      },
+      {
+        "detail": {
+          "gossip_enabled": true,
+          "interval_seconds": 2,
+          "records": {
+            "auto": {
+              "is_tombstone": false,
+              "value": "Convergence",
+              "version_number": 1
+            }
+          }
+        },
+        "id": "S2",
+        "label": "S2",
+        "online": true
+      },
+      {
+        "detail": {
+          "gossip_enabled": true,
+          "interval_seconds": 2,
+          "records": {
+            "auto": {
+              "is_tombstone": false,
+              "value": "Convergence",
+              "version_number": 1
+            }
+          }
+        },
+        "id": "S3",
+        "label": "S3",
+        "online": true
+      },
+      {
+        "detail": {
+          "gossip_enabled": true,
+          "interval_seconds": 2,
+          "records": {}
+        },
+        "id": "S4",
+        "label": "S4",
+        "online": true
+      },
+      {
+        "detail": {
+          "gossip_enabled": true,
+          "interval_seconds": 2,
+          "records": {}
+        },
+        "id": "S5",
+        "label": "S5",
+        "online": true
+      }
+    ],
+    "result": {
+      "acks": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "committed": true,
+      "key": "auto",
+      "record": {
+        "is_tombstone": false,
+        "value": "Convergence",
+        "version_number": 1
+      }
+    }
+  }
+}
